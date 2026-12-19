@@ -1,6 +1,6 @@
 # Restaurant Data Analysis
 
-Exploratory analysis of 9,551 restaurant listings across 15 countries using Python, pandas, Matplotlib, and Seaborn. The notebook examines cuisine availability, city coverage, price bands, delivery, ratings, votes, and table booking.
+Exploratory analysis of 9,551 restaurant listings across 15 countries using Python, pandas, Matplotlib, and Seaborn. The [analysis notebook](Restaurant_Data_Analysis.ipynb) examines cuisine availability, city coverage, price bands, delivery, ratings, votes, and table booking.
 
 ## Run the project
 
@@ -11,7 +11,9 @@ python -m pip install -r requirements.txt
 jupyter notebook Restaurant_Data_Analysis.ipynb
 ```
 
-Run the notebook from top to bottom. It reads [Dataset.csv](Dataset.csv), regenerates [Cleaned_Dataset.csv](Cleaned_Dataset.csv), and saves charts under `images/`. The cleaned file keeps all 9,551 rows and replaces nine missing cuisine values with `Unknown`. Zero ratings are kept in the CSV but excluded from rating averages and rating-based comparisons.
+Run the notebook from top to bottom in the cloned project folder. It reads [Dataset.csv](Dataset.csv) and overwrites the local copy of [Cleaned_Dataset.csv](Cleaned_Dataset.csv) and any existing charts it generates under `images/`.
+
+The cleaned file retains all 9,551 listings and fills nine missing cuisine values with `Unknown`. The **2,148** zero ratings mark unrated listings and remain in the CSV. Rating averages and comparisons use the **7,403** listings with a positive rating; listing counts and delivery shares still use all rows.
 
 ## Key findings
 
